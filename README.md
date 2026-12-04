@@ -41,8 +41,8 @@ Olá! Me chamo Pedro Juan e sou estudante de ADS na Universidade Senac, uma opor
   <a href="https://www.linkedin.com/in/pedrojuanafk/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-1C1C1C?style=for-the-badge&logo=linkedin&logoColor=D3D3D3" alt="LinkedIn" />
   </a>
-  <a href="mailto:pedro.juan.dev@outlook.com" target="_blank">
-    <img src="https://img.shields.io/badge/outlook-1C1C1C?style=for-the-badge&logo=outlook&logoColor=D3D3D3" alt="Email" />
+  <a href="mailto:pedro.juanpereiradev@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-1C1C1C?style=for-the-badge&logo=outlook&logoColor=D3D3D3" alt="Email" />
   </a>
   <a href="https://discordapp.com/users/pedrojuandev" target="_blank">
     <img src="https://img.shields.io/badge/Discord-1C1C1C?style=for-the-badge&logo=discord&logoColor=D3D3D3" alt="Discord" />
